@@ -53,9 +53,23 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Post create connection, Post create host, Post delete connection, Post delete host, Post get connection, Post get host, Post list connections, Post list hosts, Post list tags for resource, Post tag resource, Post untag resource, Post update host |
+<details>
+<summary><b>Default</b> (12 operations)</summary>
+
+- Post Create Connection
+- Post Create Host
+- Post Delete Connection
+- Post Delete Host
+- Post Get Connection
+- Post Get Host
+- Post List Connections
+- Post List Hosts
+- Post List Tags For Resource
+- Post Tag Resource
+- Post Untag Resource
+- Post Update Host
+
+</details>
 
 ---
 

@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class AmazonawsCodestarConnections implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'amazonaws-codestar-connections',
+		displayName: 'Amazonaws Codestar Connections',
 		name: 'N8nDevAmazonawsCodestarConnections',
 		icon: { light: 'file:./amazonaws-codestar-connections.png', dark: 'file:./amazonaws-codestar-connections.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'AWS CodeStar Connections This AWS CodeStar Connections API Reference provides descriptions and usage examples of the operations and data types for the AWS CodeStar Connectio..',
-		defaults: { name: 'amazonaws-codestar-connections' },
+		description: 'AWS CodeStar Connections API reference for operations and data types.',
+		defaults: { name: 'Amazonaws Codestar Connections' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

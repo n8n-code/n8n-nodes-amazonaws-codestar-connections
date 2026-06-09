@@ -8,7 +8,7 @@ import type {
 export class AmazonawsCodestarConnectionsApi implements ICredentialType {
 	name = 'N8nDevAmazonawsCodestarConnectionsApi';
 
-	displayName = 'amazonaws-codestar-connections API';
+	displayName = 'Amazonaws Codestar Connections API';
 
 	icon: Icon = { light: 'file:../nodes/AmazonawsCodestarConnections/amazonaws-codestar-connections.png', dark: 'file:../nodes/AmazonawsCodestarConnections/amazonaws-codestar-connections.dark.png' };
 
@@ -22,7 +22,7 @@ export class AmazonawsCodestarConnectionsApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'http://codestar-connections.us-east-1.amazonaws.com',
-			description: 'The base URL of your amazonaws-codestar-connections API server',
+			description: 'The base URL of your Amazonaws Codestar Connections API server',
 		},
 		{
 			displayName: 'API Key',
